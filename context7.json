@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/revenuedot/purchases-hybrid-common",
+  "public_key": "pk_bQlaEnUdkFxIBXScHleVi",
   "projectTitle": "RevenueDot Purchases Hybrid Common",
   "description": "Shared native and TypeScript layer under RevenueDot's React Native, Flutter, Capacitor, Unity and Cordova SDKs, forked from RevenueCat's MIT purchases-hybrid-common.",
   "folders": [],
